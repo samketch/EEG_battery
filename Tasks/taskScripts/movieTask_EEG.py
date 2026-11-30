@@ -127,7 +127,7 @@ class MovieLogger:
 
 def run_movie_task(win, participant_id, seed, movie_filenames, movie_dir, data_dir,
                     pre_fixation_sec, inter_fixation_sec, esq_questions, esq_instructions,
-                    trigger_sender, condition=None):
+                    trigger_sender, condition=None, movie_size=MOVIE_SIZE):
     """Plays each clip in movie_filenames (already in presentation order),
     followed immediately by an ESQ block after each clip.
 
@@ -138,7 +138,8 @@ def run_movie_task(win, participant_id, seed, movie_filenames, movie_dir, data_d
     finished. `esq_questions`/`esq_instructions` come from ESQ.load_questions()/
     load_instructions(), loaded once up front so a bad ESQ file fails fast.
     `trigger_sender` is an already-connected EEG_triggers.NicTriggerSender;
-    its lifecycle (connect/close) is owned by the caller.
+    its lifecycle (connect/close) is owned by the caller. `movie_size` is the
+    on-screen clip size in pixels (smaller in windowed test mode).
 
     Returns the path to the movie_log.csv this session just wrote, for any
     post-processing keyed on it (e.g. check_easy_markers.py).
@@ -160,7 +161,7 @@ def run_movie_task(win, participant_id, seed, movie_filenames, movie_dir, data_d
             _show_fixation(win, fixation_duration, cross)
 
             try:
-                mov = visual.MovieStim3(win, movie_path, size=MOVIE_SIZE, loop=False)
+                mov = visual.MovieStim3(win, movie_path, size=movie_size, loop=False)
             except Exception as exc:
                 raise RuntimeError("Failed to load movie '{}': {}".format(movie_filename, exc)) from exc
 

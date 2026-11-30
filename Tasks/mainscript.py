@@ -40,8 +40,9 @@ LSL_STREAM_NAME = "MovieTaskTriggers"
 # short fixations, purely so playback/logging/triggers can be iterated on
 # quickly. Production behavior (fullscreen, all 8 clips, 30s/10s fixations)
 # is untouched by this flag being True/False -- it's a switch, not a
-# permanent change to the production values.
-TEST_MODE = True
+# permanent change to the production values. (In both modes, how many of the
+# clips are shown is set in the start-up dialog; see DEFAULT_N_MOVIES.)
+TEST_MODE = False
 
 MOVIE_DIR = os.path.join(SCRIPT_DIR, "taskScripts", "resources", "Movie_Task", "videos")
 
@@ -65,6 +66,17 @@ PRODUCTION_BETWEEN_CLIPS_FIXATION_SEC = 10.0
 TEST_PRE_FIRST_FIXATION_SEC = 3.0
 TEST_BETWEEN_CLIPS_FIXATION_SEC = 2.0
 
+# Test mode runs in a window this size; clips are scaled to fit it (16:9)
+# instead of being drawn at the full-screen 1920x1080 and cropped.
+TEST_WINDOW_SIZE = (1440, 960)
+TEST_MOVIE_SIZE = (1440, 810)
+
+# How many clips each participant sees by default. The subset is drawn at
+# random from the experiment seed, so the same seed always gives the same
+# clips in the same order. Can be changed per session in the start-up dialog;
+# set it to len(MOVIE_FILENAMES) to show every clip.
+DEFAULT_N_MOVIES = 4
+
 MOVIE_FILENAMES = TEST_MOVIE_FILENAMES if TEST_MODE else PRODUCTION_MOVIE_FILENAMES
 PRE_FIRST_FIXATION_SEC = TEST_PRE_FIRST_FIXATION_SEC if TEST_MODE else PRODUCTION_PRE_FIRST_FIXATION_SEC
 BETWEEN_CLIPS_FIXATION_SEC = TEST_BETWEEN_CLIPS_FIXATION_SEC if TEST_MODE else PRODUCTION_BETWEEN_CLIPS_FIXATION_SEC
@@ -73,15 +85,22 @@ PARTICIPANT_ID_PATTERN = re.compile(r"^[A-Za-z0-9_-]+$")
 
 
 def get_participant_info():
-    """Show a GUI dialog to collect participant ID and experiment seed.
+    """Show a GUI dialog to collect participant ID, experiment seed and the
+    number of clips to show.
 
     Re-prompts until a non-empty, filesystem-safe participant ID is given.
     The seed defaults to a random value but can be overridden to reproduce
-    a specific participant's movie order.
+    a specific participant's clip subset and order.
     """
+    n_available = len(MOVIE_FILENAMES)
+    n_label = "Number of clips (1-{})".format(n_available)
     while True:
-        info = {"Participant ID": "", "Experiment Seed": random.randint(1, 9_999_999)}
-        dlg = gui.DlgFromDict(info, title="EEG Movie Task", order=["Participant ID", "Experiment Seed"])
+        info = {
+            "Participant ID": "",
+            "Experiment Seed": random.randint(1, 9_999_999),
+            n_label: min(DEFAULT_N_MOVIES, n_available),
+        }
+        dlg = gui.DlgFromDict(info, title="EEG Movie Task", order=["Participant ID", "Experiment Seed", n_label])
         if not dlg.OK:
             core.quit()
 
@@ -99,21 +118,32 @@ def get_participant_info():
             print("Experiment Seed must be an integer. Please try again.")
             continue
 
-        return participant_id, seed
+        try:
+            n_movies = int(info[n_label])
+        except (TypeError, ValueError):
+            print("Number of clips must be an integer. Please try again.")
+            continue
+        if not 1 <= n_movies <= n_available:
+            print("Number of clips must be between 1 and {}. Please try again.".format(n_available))
+            continue
+
+        return participant_id, seed, n_movies
 
 
-def build_movie_order(seed):
-    """Deterministically shuffle the movie list from the experiment seed.
+def build_movie_order(seed, n_movies):
+    """Pick n_movies clips at random and put them in a random order, both
+    determined by the experiment seed.
 
-    Using a seeded, task-local Random instance (rather than the global
-    `random` module) means this ordering can't accidentally be perturbed
-    by unrelated calls to random elsewhere, and is fully reproducible from
-    the seed alone.
+    Shuffling the full list and keeping the first n_movies gives a uniformly
+    random subset in a random order. Using a seeded, task-local Random
+    instance (rather than the global `random` module) means this can't
+    accidentally be perturbed by unrelated calls to random elsewhere, and is
+    fully reproducible from the seed (and n_movies) alone.
     """
     rng = random.Random(seed)
     order = MOVIE_FILENAMES.copy()
     rng.shuffle(order)
-    return order
+    return order[:n_movies]
 
 
 def verify_movies_exist(order):
@@ -144,11 +174,12 @@ def show_text_screen(win, text):
 
 def main():
     if TEST_MODE:
-        print("*** TEST_MODE is True: 3-clip subset, windowed, short fixations. ***")
+        print("*** TEST_MODE is True: 3-clip test list, windowed, short fixations. ***")
         print("*** Set TEST_MODE = False in mainscript.py before any real session. ***")
 
-    participant_id, seed = get_participant_info()
-    movie_order = build_movie_order(seed)
+    participant_id, seed, n_movies = get_participant_info()
+    movie_order = build_movie_order(seed, n_movies)
+    print("Clips this session (seed {}): {}".format(seed, ", ".join(movie_order)))
     verify_movies_exist(movie_order)
     movie_intro_text = load_text_file(INTRO_TEXT_PATH)
     esq_questions = ESQ.load_questions()
@@ -165,7 +196,7 @@ def main():
     win = None
     movie_log_path = None
     try:
-        win = visual.Window(size=(1440, 960), color="white", fullscr=True, screen=1, units="pix")
+        win = visual.Window(size=TEST_WINDOW_SIZE, color="white", fullscr=not TEST_MODE, screen=1, units="pix")
 
         show_text_screen(
             win,
@@ -188,6 +219,7 @@ def main():
             esq_questions=esq_questions,
             esq_instructions=esq_instructions,
             trigger_sender=trigger_sender,
+            movie_size=TEST_MOVIE_SIZE if TEST_MODE else movieTask_EEG.MOVIE_SIZE,
         )
 
         show_text_screen(
