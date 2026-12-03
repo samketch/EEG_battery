@@ -1,0 +1,33 @@
+Timepoint,Time,Is_correct,Experience Sampling Question,Experience Sampling Response,Task,Task Iteration,Participant ID,Response_Key,Auxillary Data,Assoc Task
+ESQ,400.0409655000549,,Intrusive_start,,Experience Sampling Questions,1,Felix,,,Movie Task-pulpFiction
+ESQ,406.6375368000008,,Intrusive_response,6.10000000000001,Experience Sampling Questions,1,Felix,,Marker Started at 9,Movie Task-pulpFiction
+ESQ,406.63986029988155,,Future_start,,Experience Sampling Questions,1,Felix,,,Movie Task-pulpFiction
+ESQ,409.9896114000585,,Future_response,9.499999999999998,Experience Sampling Questions,1,Felix,,Marker Started at 9,Movie Task-pulpFiction
+ESQ,409.991769899847,,Emotion_start,,Experience Sampling Questions,1,Felix,,,Movie Task-pulpFiction
+ESQ,414.3096000999212,,Emotion_response,8.599999999999994,Experience Sampling Questions,1,Felix,,Marker Started at 7,Movie Task-pulpFiction
+ESQ,414.311708800029,,Words_start,,Experience Sampling Questions,1,Felix,,,Movie Task-pulpFiction
+ESQ,419.7137861000374,,Words_response,9.999999999999993,Experience Sampling Questions,1,Felix,,Marker Started at 8,Movie Task-pulpFiction
+ESQ,419.73849899997003,,Detailed_start,,Experience Sampling Questions,1,Felix,,,Movie Task-pulpFiction
+ESQ,424.70107239997014,,Detailed_response,4.300000000000017,Experience Sampling Questions,1,Felix,,Marker Started at 10,Movie Task-pulpFiction
+ESQ,424.70320590003394,,Past_start,,Experience Sampling Questions,1,Felix,,,Movie Task-pulpFiction
+ESQ,428.6556494999677,,Past_response,1.6000000000000045,Experience Sampling Questions,1,Felix,,Marker Started at 7,Movie Task-pulpFiction
+ESQ,428.6577766998671,,Problem_start,,Experience Sampling Questions,1,Felix,,,Movie Task-pulpFiction
+ESQ,437.14549429994076,,Problem_response,3.099999999999998,Experience Sampling Questions,1,Felix,,Marker Started at 5,Movie Task-pulpFiction
+ESQ,437.1476894998923,,Other_start,,Experience Sampling Questions,1,Felix,,,Movie Task-pulpFiction
+ESQ,440.84860510006547,,Other_response,6.799999999999995,Experience Sampling Questions,1,Felix,,Marker Started at 3,Movie Task-pulpFiction
+ESQ,440.850081600016,,Self_start,,Experience Sampling Questions,1,Felix,,,Movie Task-pulpFiction
+ESQ,448.62195589998737,,Self_response,4.300000000000001,Experience Sampling Questions,1,Felix,,Marker Started at 4,Movie Task-pulpFiction
+ESQ,448.6241363999434,,Deliberate_start,,Experience Sampling Questions,1,Felix,,,Movie Task-pulpFiction
+ESQ,453.04094509989955,,Deliberate_response,2.4999999999999996,Experience Sampling Questions,1,Felix,,Marker Started at 3,Movie Task-pulpFiction
+ESQ,453.04308989993297,,Focus_start,,Experience Sampling Questions,1,Felix,,,Movie Task-pulpFiction
+ESQ,457.1284878998995,,Focus_response,7.699999999999991,Experience Sampling Questions,1,Felix,,Marker Started at 4,Movie Task-pulpFiction
+ESQ,457.1308380998671,,Images_start,,Experience Sampling Questions,1,Felix,,,Movie Task-pulpFiction
+ESQ,461.2984088999219,,Images_response,1.0,Experience Sampling Questions,1,Felix,,Marker Started at 3,Movie Task-pulpFiction
+ESQ,461.30088669992983,,Absorption_start,,Experience Sampling Questions,1,Felix,,,Movie Task-pulpFiction
+ESQ,478.44554340001196,,Absorption_response,5.700000000000001,Experience Sampling Questions,1,Felix,,Marker Started at 6,Movie Task-pulpFiction
+ESQ,478.4478297000751,,Distracting_start,,Experience Sampling Questions,1,Felix,,,Movie Task-pulpFiction
+ESQ,483.1145398998633,,Distracting_response,3.9,Experience Sampling Questions,1,Felix,,Marker Started at 4,Movie Task-pulpFiction
+ESQ,483.11666339985095,,Knowledge_start,,Experience Sampling Questions,1,Felix,,,Movie Task-pulpFiction
+ESQ,487.5019594000187,,Knowledge_response,4.700000000000003,Experience Sampling Questions,1,Felix,,Marker Started at 2,Movie Task-pulpFiction
+ESQ,487.5040497998707,,Sounds_start,,Experience Sampling Questions,1,Felix,,,Movie Task-pulpFiction
+ESQ,490.97353029996157,,Sounds_response,6.200000000000003,Experience Sampling Questions,1,Felix,,Marker Started at 7,Movie Task-pulpFiction
