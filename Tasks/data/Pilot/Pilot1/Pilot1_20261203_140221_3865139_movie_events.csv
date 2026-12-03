@@ -1,0 +1,17 @@
+participant_id,movie_filename,presentation_order,event,timestamp_iso,time_experiment_seconds
+Pilot1,shawshank.mp4,1,movie_start,2026-12-03T14:02:55.638,34.463864
+Pilot1,shawshank.mp4,1,movie_end,2026-12-03T14:08:55.564,394.389940
+Pilot1,shawshank.mp4,1,esq_start,2026-12-03T14:08:55.567,394.392971
+Pilot1,shawshank.mp4,1,esq_end,2026-12-03T14:11:24.938,543.764100
+Pilot1,backToFuture.mp4,2,movie_start,2026-12-03T14:11:36.719,555.544729
+Pilot1,backToFuture.mp4,2,movie_end,2026-12-03T14:17:36.805,915.630503
+Pilot1,backToFuture.mp4,2,esq_start,2026-12-03T14:17:36.809,915.635544
+Pilot1,backToFuture.mp4,2,esq_end,2026-12-03T14:19:37.173,1035.999193
+Pilot1,500Days.mp4,3,movie_start,2026-12-03T14:19:51.013,1049.839233
+Pilot1,500Days.mp4,3,movie_end,2026-12-03T14:30:51.148,1709.974089
+Pilot1,500Days.mp4,3,esq_start,2026-12-03T14:30:51.150,1709.976924
+Pilot1,500Days.mp4,3,esq_end,2026-12-03T14:32:18.037,1796.863750
+Pilot1,12_years.mp4,4,movie_start,2026-12-03T14:32:29.909,1808.735798
+Pilot1,12_years.mp4,4,movie_end,2026-12-03T14:38:29.954,2168.779628
+Pilot1,12_years.mp4,4,esq_start,2026-12-03T14:38:29.958,2168.784495
+Pilot1,12_years.mp4,4,esq_end,2026-12-03T14:39:57.176,2256.002203

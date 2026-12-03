@@ -1,0 +1,32 @@
+pygame 2.6.1 (SDL 2.28.4, Python 3.6.13)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+Clips this session (seed 3865139): shawshank.mp4, backToFuture.mp4, 500Days.mp4, 12_years.mp4
+LSL marker stream 'MovieTaskTriggers' is live.
+275.5452 	WARNING 	Monitor specification not found. Creating a temporary one...
+275.5559 	WARNING 	User requested fullscreen with size [1440  960], but screen is actually [2560, 1440]. Using actual size
+318.8075 	WARNING 	The 'psychtoolbox' library cannot be loaded but is required for audio capture (use `pip install psychtoolbox` to get it). Microphone recording will be unavailable this session. Note that opening a microphone stream will raise an error.
+318.8088 	WARNING 	Speech-to-text recognition module not available (use command `pip install SpeechRecognition` to get it. Transcription will be unavailable.
+319.0343 	WARNING 	We strongly recommend you activate the PTB sound engine in PsychoPy prefs as the preferred audio engine. Its timing is vastly superior. Your prefs are currently set to use ['sounddevice', 'pyo', 'pygame'] (in that order).
+468.4407 	WARNING 	147.10355920001166: Video catchup needed, advancing self._nextFrameT from 147.00000000000503 to 147.04000000000502
+686.3883 	WARNING 	RatingScale unnamed RatingScale: len(labels) not equal to len(tickMarks)
+1206.5588 	WARNING 	RatingScale unnamed RatingScale: len(labels) not equal to len(tickMarks)
+1728.4361 	WARNING 	391.7323321666918: Video catchup needed, advancing self._nextFrameT from 391.6333333334293 to 391.66666666676264
+2000.0621 	WARNING 	RatingScale unnamed RatingScale: len(labels) not equal to len(tickMarks)
+2148.5309 	WARNING 	52.91949790000217: Video catchup needed, advancing self._nextFrameT from 52.679999999999055 to 52.719999999999054
+2148.5310 	WARNING 	52.91957659999025: Video catchup needed, advancing self._nextFrameT from 52.719999999999054 to 52.75999999999905
+2148.5310 	WARNING 	52.91958560000057: Video catchup needed, advancing self._nextFrameT from 52.75999999999905 to 52.79999999999905
+2148.5310 	WARNING 	52.919592499994906: Video catchup needed, advancing self._nextFrameT from 52.79999999999905 to 52.83999999999905
+2148.7209 	WARNING 	53.10951459998614: Video catchup needed, advancing self._nextFrameT from 52.95999999999905 to 52.99999999999905
+2148.7209 	WARNING 	53.10954579999088: Video catchup needed, advancing self._nextFrameT from 52.99999999999905 to 53.03999999999905
+2208.5182 	WARNING 	112.90675739999278: Video catchup needed, advancing self._nextFrameT from 112.72000000000642 to 112.76000000000643
+2208.5182 	WARNING 	112.90678369998932: Video catchup needed, advancing self._nextFrameT from 112.76000000000643 to 112.80000000000643
+2208.5182 	WARNING 	112.90679179999279: Video catchup needed, advancing self._nextFrameT from 112.80000000000643 to 112.84000000000644
+2208.6135 	WARNING 	113.00210169999627: Video catchup needed, advancing self._nextFrameT from 112.92000000000645 to 112.96000000000646
+2208.6135 	WARNING 	Max reportNDroppedFrames reached, will not log any more dropped frames
+2458.8948 	WARNING 	RatingScale unnamed RatingScale: len(labels) not equal to len(tickMarks)
+Found .easy file: C:\Users\THinC Lab.DESKTOP-TJDONQ9\Documents\GitHub\EEG_battery\Tasks\data\EEG_data\20261203140207_Pilot1_EEGMovieBattery.easy
+Annotated C:\Users\THinC Lab.DESKTOP-TJDONQ9\Documents\GitHub\EEG_battery\Tasks\data\Pilot\Pilot1\Pilot1_20261203_140221_3865139_movie_log.csv with easy_file_start_index / easy_file_end_index.
+Wrote C:\Users\THinC Lab.DESKTOP-TJDONQ9\Documents\GitHub\EEG_battery\Tasks\data\Pilot\Pilot1\clips\Pilot1_order1_shawshank.easy (179962 rows, samples 23708-203669)
+Wrote C:\Users\THinC Lab.DESKTOP-TJDONQ9\Documents\GitHub\EEG_battery\Tasks\data\Pilot\Pilot1\clips\Pilot1_order2_backToFuture.easy (180042 rows, samples 284246-464287)
+Wrote C:\Users\THinC Lab.DESKTOP-TJDONQ9\Documents\GitHub\EEG_battery\Tasks\data\Pilot\Pilot1\clips\Pilot1_order3_500Days.easy (330066 rows, samples 531390-861455)
+Wrote C:\Users\THinC Lab.DESKTOP-TJDONQ9\Documents\GitHub\EEG_battery\Tasks\data\Pilot\Pilot1\clips\Pilot1_order4_12_years.easy (180021 rows, samples 910835-1090855)

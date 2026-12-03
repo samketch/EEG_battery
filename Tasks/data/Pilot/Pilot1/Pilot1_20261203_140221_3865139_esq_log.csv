@@ -1,0 +1,129 @@
+Timepoint,Time,Is_correct,Experience Sampling Question,Experience Sampling Response,Task,Task Iteration,Participant ID,Response_Key,Auxillary Data,Assoc Task
+ESQ,399.575954800006,,Images_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-shawshank
+ESQ,414.8898397000157,,Images_response,8.0,Experience Sampling Questions,1,Pilot1,,Marker Started at 8,Movie Task-shawshank
+ESQ,414.8921834999928,,Focus_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-shawshank
+ESQ,416.1408454000193,,Focus_response,3.0,Experience Sampling Questions,1,Pilot1,,Marker Started at 3,Movie Task-shawshank
+ESQ,416.1432306000206,,Deliberate_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-shawshank
+ESQ,427.38384940000833,,Deliberate_response,3.0000000000000018,Experience Sampling Questions,1,Pilot1,,Marker Started at 6,Movie Task-shawshank
+ESQ,427.38596859999234,,Words_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-shawshank
+ESQ,445.4319635000138,,Words_response,5.000000000000003,Experience Sampling Questions,1,Pilot1,,Marker Started at 2,Movie Task-shawshank
+ESQ,445.43860510000377,,Self_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-shawshank
+ESQ,452.50463260000106,,Self_response,1.0,Experience Sampling Questions,1,Pilot1,,Marker Started at 4,Movie Task-shawshank
+ESQ,452.50702170000295,,Knowledge_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-shawshank
+ESQ,464.02987500000745,,Knowledge_response,2.999999999999999,Experience Sampling Questions,1,Pilot1,,Marker Started at 4,Movie Task-shawshank
+ESQ,464.0322650000162,,Sounds_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-shawshank
+ESQ,471.58679299999494,,Sounds_response,1.9999999999999982,Experience Sampling Questions,1,Pilot1,,Marker Started at 4,Movie Task-shawshank
+ESQ,471.5889540000062,,Other_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-shawshank
+ESQ,478.5928807000164,,Other_response,7.000000000000011,Experience Sampling Questions,1,Pilot1,,Marker Started at 10,Movie Task-shawshank
+ESQ,478.595029899996,,Distracting_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-shawshank
+ESQ,486.9988587000116,,Distracting_response,1.0,Experience Sampling Questions,1,Pilot1,,Marker Started at 2,Movie Task-shawshank
+ESQ,487.00101300000097,,Intrusive_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-shawshank
+ESQ,493.4866982999956,,Intrusive_response,2.000000000000001,Experience Sampling Questions,1,Pilot1,,Marker Started at 6,Movie Task-shawshank
+ESQ,493.488889500004,,Past_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-shawshank
+ESQ,500.0769162999932,,Past_response,7.499999999999995,Experience Sampling Questions,1,Pilot1,,Marker Started at 6,Movie Task-shawshank
+ESQ,500.079146700009,,Absorption_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-shawshank
+ESQ,511.53785200000857,,Absorption_response,4.100000000000003,Experience Sampling Questions,1,Pilot1,,Marker Started at 6,Movie Task-shawshank
+ESQ,511.5403148000187,,Detailed_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-shawshank
+ESQ,516.5733966999978,,Detailed_response,8.49999999999999,Experience Sampling Questions,1,Pilot1,,Marker Started at 2,Movie Task-shawshank
+ESQ,516.575617800001,,Emotion_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-shawshank
+ESQ,523.2293466000119,,Emotion_response,5.000000000000014,Experience Sampling Questions,1,Pilot1,,Marker Started at 9,Movie Task-shawshank
+ESQ,523.2316181999922,,Problem_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-shawshank
+ESQ,533.2028356000083,,Problem_response,5.10000000000001,Experience Sampling Questions,1,Pilot1,,Marker Started at 8,Movie Task-shawshank
+ESQ,533.2035418000014,,Future_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-shawshank
+ESQ,543.7618734000134,,Future_response,6.9999999999999964,Experience Sampling Questions,1,Pilot1,,Marker Started at 6,Movie Task-shawshank
+ESQ,919.7389580000017,,Emotion_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-backToFuture
+ESQ,933.728926700016,,Emotion_response,3.1999999999999993,Experience Sampling Questions,1,Pilot1,,Marker Started at 4,Movie Task-backToFuture
+ESQ,933.7314802000183,,Self_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-backToFuture
+ESQ,939.1497785999964,,Self_response,2.1000000000000116,Experience Sampling Questions,1,Pilot1,,Marker Started at 9,Movie Task-backToFuture
+ESQ,939.1519387000008,,Past_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-backToFuture
+ESQ,947.556135699997,,Past_response,5.000000000000003,Experience Sampling Questions,1,Pilot1,,Marker Started at 2,Movie Task-backToFuture
+ESQ,947.5583508000127,,Absorption_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-backToFuture
+ESQ,957.5989560000016,,Absorption_response,6.0,Experience Sampling Questions,1,Pilot1,,Marker Started at 6,Movie Task-backToFuture
+ESQ,957.6014222000085,,Sounds_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-backToFuture
+ESQ,967.7229239000008,,Sounds_response,2.3000000000000047,Experience Sampling Questions,1,Pilot1,,Marker Started at 7,Movie Task-backToFuture
+ESQ,967.725076200004,,Distracting_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-backToFuture
+ESQ,974.7110926000169,,Distracting_response,3.0,Experience Sampling Questions,1,Pilot1,,Marker Started at 3,Movie Task-backToFuture
+ESQ,974.7132738000073,,Other_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-backToFuture
+ESQ,980.9168070000014,,Other_response,8.000000000000004,Experience Sampling Questions,1,Pilot1,,Marker Started at 9,Movie Task-backToFuture
+ESQ,980.9189608000161,,Intrusive_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-backToFuture
+ESQ,984.5879598000029,,Intrusive_response,6.500000000000005,Experience Sampling Questions,1,Pilot1,,Marker Started at 8,Movie Task-backToFuture
+ESQ,984.590371600003,,Detailed_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-backToFuture
+ESQ,989.5569606999925,,Detailed_response,8.899999999999997,Experience Sampling Questions,1,Pilot1,,Marker Started at 8,Movie Task-backToFuture
+ESQ,989.5591389000183,,Deliberate_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-backToFuture
+ESQ,995.6783799999976,,Deliberate_response,8.1,Experience Sampling Questions,1,Pilot1,,Marker Started at 8,Movie Task-backToFuture
+ESQ,995.7070441000105,,Focus_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-backToFuture
+ESQ,1003.5863654999994,,Focus_response,2.1000000000000045,Experience Sampling Questions,1,Pilot1,,Marker Started at 7,Movie Task-backToFuture
+ESQ,1003.5885582000192,,Images_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-backToFuture
+ESQ,1007.9730248000124,,Images_response,8.29999999999999,Experience Sampling Questions,1,Pilot1,,Marker Started at 2,Movie Task-backToFuture
+ESQ,1007.9751784999971,,Problem_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-backToFuture
+ESQ,1014.4109606000129,,Problem_response,3.8000000000000016,Experience Sampling Questions,1,Pilot1,,Marker Started at 2,Movie Task-backToFuture
+ESQ,1014.4125199000118,,Knowledge_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-backToFuture
+ESQ,1025.2029503000085,,Knowledge_response,4.300000000000001,Experience Sampling Questions,1,Pilot1,,Marker Started at 4,Movie Task-backToFuture
+ESQ,1025.2050868000078,,Future_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-backToFuture
+ESQ,1029.9729906000139,,Future_response,8.099999999999993,Experience Sampling Questions,1,Pilot1,,Marker Started at 6,Movie Task-backToFuture
+ESQ,1029.975090699998,,Words_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-backToFuture
+ESQ,1035.9969936000125,,Words_response,4.000000000000002,Experience Sampling Questions,1,Pilot1,,Marker Started at 2,Movie Task-backToFuture
+ESQ,1713.2426668000116,,Distracting_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-500Days
+ESQ,1719.533041799994,,Distracting_response,2.900000000000009,Experience Sampling Questions,1,Pilot1,,Marker Started at 8,Movie Task-500Days
+ESQ,1719.535268000007,,Words_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-500Days
+ESQ,1726.237226600002,,Words_response,7.299999999999992,Experience Sampling Questions,1,Pilot1,,Marker Started at 5,Movie Task-500Days
+ESQ,1726.2393656000204,,Emotion_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-500Days
+ESQ,1730.8765262000088,,Emotion_response,2.3999999999999986,Experience Sampling Questions,1,Pilot1,,Marker Started at 4,Movie Task-500Days
+ESQ,1730.8787476000143,,Focus_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-500Days
+ESQ,1736.2130735999963,,Focus_response,3.5000000000000004,Experience Sampling Questions,1,Pilot1,,Marker Started at 3,Movie Task-500Days
+ESQ,1736.2152332999976,,Other_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-500Days
+ESQ,1741.2017466000107,,Other_response,7.199999999999992,Experience Sampling Questions,1,Pilot1,,Marker Started at 5,Movie Task-500Days
+ESQ,1741.2039686999924,,Future_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-500Days
+ESQ,1745.686283100018,,Future_response,9.099999999999989,Experience Sampling Questions,1,Pilot1,,Marker Started at 2,Movie Task-500Days
+ESQ,1745.6886355000024,,Intrusive_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-500Days
+ESQ,1749.255177300016,,Intrusive_response,6.200000000000003,Experience Sampling Questions,1,Pilot1,,Marker Started at 7,Movie Task-500Days
+ESQ,1749.257331300003,,Sounds_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-500Days
+ESQ,1754.778012099996,,Sounds_response,3.4000000000000163,Experience Sampling Questions,1,Pilot1,,Marker Started at 10,Movie Task-500Days
+ESQ,1754.7804318999988,,Knowledge_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-500Days
+ESQ,1759.6132807999966,,Knowledge_response,9.399999999999991,Experience Sampling Questions,1,Pilot1,,Marker Started at 7,Movie Task-500Days
+ESQ,1759.6155218000058,,Self_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-500Days
+ESQ,1767.7700679000118,,Self_response,3.6999999999999997,Experience Sampling Questions,1,Pilot1,,Marker Started at 4,Movie Task-500Days
+ESQ,1767.7724387000198,,Past_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-500Days
+ESQ,1771.0730893000145,,Past_response,9.200000000000003,Experience Sampling Questions,1,Pilot1,,Marker Started at 10,Movie Task-500Days
+ESQ,1771.0754682999977,,Absorption_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-500Days
+ESQ,1780.9651408999925,,Absorption_response,7.1,Experience Sampling Questions,1,Pilot1,,Marker Started at 7,Movie Task-500Days
+ESQ,1780.9674965000013,,Problem_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-500Days
+ESQ,1785.0179517999932,,Problem_response,2.6000000000000014,Experience Sampling Questions,1,Pilot1,,Marker Started at 6,Movie Task-500Days
+ESQ,1785.0202204000088,,Deliberate_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-500Days
+ESQ,1789.738039799995,,Deliberate_response,8.199999999999996,Experience Sampling Questions,1,Pilot1,,Marker Started at 7,Movie Task-500Days
+ESQ,1789.745972500008,,Images_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-500Days
+ESQ,1792.7242072999943,,Images_response,9.100000000000003,Experience Sampling Questions,1,Pilot1,,Marker Started at 10,Movie Task-500Days
+ESQ,1792.7265056000033,,Detailed_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-500Days
+ESQ,1796.8620904000127,,Detailed_response,9.199999999999987,Experience Sampling Questions,1,Pilot1,,Marker Started at 3,Movie Task-500Days
+ESQ,2172.0771181000164,,Intrusive_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-12_years
+ESQ,2179.53821280002,,Intrusive_response,6.499999999999998,Experience Sampling Questions,1,Pilot1,,Marker Started at 6,Movie Task-12_years
+ESQ,2179.540363600012,,Other_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-12_years
+ESQ,2188.2282823999994,,Other_response,2.4000000000000004,Experience Sampling Questions,1,Pilot1,,Marker Started at 2,Movie Task-12_years
+ESQ,2188.230394000013,,Words_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-12_years
+ESQ,2194.4180612000055,,Words_response,7.6999999999999975,Experience Sampling Questions,1,Pilot1,,Marker Started at 7,Movie Task-12_years
+ESQ,2194.4201625999995,,Past_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-12_years
+ESQ,2200.22104080001,,Past_response,3.0000000000000124,Experience Sampling Questions,1,Pilot1,,Marker Started at 9,Movie Task-12_years
+ESQ,2200.223659500014,,Future_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-12_years
+ESQ,2206.7438463,,Future_response,7.599999999999991,Experience Sampling Questions,1,Pilot1,,Marker Started at 5,Movie Task-12_years
+ESQ,2206.7459515999944,,Focus_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-12_years
+ESQ,2212.2651460000197,,Focus_response,2.3999999999999977,Experience Sampling Questions,1,Pilot1,,Marker Started at 5,Movie Task-12_years
+ESQ,2212.2675103000074,,Self_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-12_years
+ESQ,2216.652491200017,,Self_response,1.6999999999999993,Experience Sampling Questions,1,Pilot1,,Marker Started at 3,Movie Task-12_years
+ESQ,2216.6546503000136,,Images_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-12_years
+ESQ,2220.238178300002,,Images_response,8.899999999999997,Experience Sampling Questions,1,Pilot1,,Marker Started at 8,Movie Task-12_years
+ESQ,2220.2403223,,Absorption_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-12_years
+ESQ,2224.2739681999956,,Absorption_response,7.2999999999999945,Experience Sampling Questions,1,Pilot1,,Marker Started at 2,Movie Task-12_years
+ESQ,2224.2764876,,Problem_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-12_years
+ESQ,2228.1936296000204,,Problem_response,6.0000000000000036,Experience Sampling Questions,1,Pilot1,,Marker Started at 7,Movie Task-12_years
+ESQ,2228.1958733999927,,Distracting_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-12_years
+ESQ,2232.5321504000167,,Distracting_response,2.5000000000000155,Experience Sampling Questions,1,Pilot1,,Marker Started at 10,Movie Task-12_years
+ESQ,2232.5345556999964,,Emotion_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-12_years
+ESQ,2236.9171406000096,,Emotion_response,2.3000000000000083,Experience Sampling Questions,1,Pilot1,,Marker Started at 8,Movie Task-12_years
+ESQ,2236.919284600008,,Knowledge_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-12_years
+ESQ,2243.707861700008,,Knowledge_response,4.800000000000014,Experience Sampling Questions,1,Pilot1,,Marker Started at 9,Movie Task-12_years
+ESQ,2243.7093295000086,,Sounds_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-12_years
+ESQ,2247.445061000006,,Sounds_response,2.699999999999999,Experience Sampling Questions,1,Pilot1,,Marker Started at 4,Movie Task-12_years
+ESQ,2247.4471810999967,,Detailed_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-12_years
+ESQ,2251.3460654999944,,Detailed_response,8.79999999999999,Experience Sampling Questions,1,Pilot1,,Marker Started at 6,Movie Task-12_years
+ESQ,2251.3485827000113,,Deliberate_start,,Experience Sampling Questions,1,Pilot1,,,Movie Task-12_years
+ESQ,2255.9998969000007,,Deliberate_response,3.8000000000000096,Experience Sampling Questions,1,Pilot1,,Marker Started at 8,Movie Task-12_years

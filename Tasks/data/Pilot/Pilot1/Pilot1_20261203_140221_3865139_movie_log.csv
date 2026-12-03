@@ -1,0 +1,5 @@
+participant_id,movie_id,movie_filename,presentation_order,condition,random_seed,start_timestamp_iso,end_timestamp_iso,start_time_experiment_seconds,end_time_experiment_seconds,duration_seconds,easy_file_start_index,easy_file_end_index
+Pilot1,shawshank,shawshank.mp4,1,,3865139,2026-12-03T14:02:55.638,2026-12-03T14:08:55.564,34.463864,394.389940,359.926076,23708,203669
+Pilot1,backToFuture,backToFuture.mp4,2,,3865139,2026-12-03T14:11:36.719,2026-12-03T14:17:36.805,555.544729,915.630503,360.085774,284246,464287
+Pilot1,500Days,500Days.mp4,3,,3865139,2026-12-03T14:19:51.013,2026-12-03T14:30:51.148,1049.839233,1709.974089,660.134857,531390,861455
+Pilot1,12_years,12_years.mp4,4,,3865139,2026-12-03T14:32:29.909,2026-12-03T14:38:29.954,1808.735798,2168.779628,360.043830,910835,1090855
